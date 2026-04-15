@@ -1,0 +1,12 @@
+{
+  "name": "social_media1",
+  "version": "1.0.0",
+  "description": "Social media posts app",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"No tests yet\""
+  },
+  "author": "Calvin",
+  "license": "ISC"
+}
